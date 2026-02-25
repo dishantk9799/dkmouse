@@ -1,0 +1,89 @@
+@font-face {
+    font-family: "Serif";
+    src: url("https://db.onlinewebfonts.com/t/8cb72a773a91df29733eddddaae5cf7e.eot");
+    src: url("https://db.onlinewebfonts.com/t/8cb72a773a91df29733eddddaae5cf7e.eot?#iefix")format("embedded-opentype"),
+        url("https://db.onlinewebfonts.com/t/8cb72a773a91df29733eddddaae5cf7e.woff2")format("woff2"),
+        url("https://db.onlinewebfonts.com/t/8cb72a773a91df29733eddddaae5cf7e.woff")format("woff"),
+        url("https://db.onlinewebfonts.com/t/8cb72a773a91df29733eddddaae5cf7e.ttf")format("truetype"),
+        url("https://db.onlinewebfonts.com/t/8cb72a773a91df29733eddddaae5cf7e.svg#OSerif")format("svg");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Serif';
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background: black;
+    color: #A52423;
+    cursor: none;
+}
+
+h1 {
+    font-size: 12vw;
+
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cursor {
+    display: none;
+    position: fixed;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 999;
+}
+
+.cursor img {
+    width: 100%;
+    height: 100%;
+}
+
+.container {
+    width: 30vw;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.smile {
+    height: 60%;
+    width: 100%;
+}
+
+.smile img {
+    height: 100%;
+    width: 100%;
+}
+
+@media (max-width:640px) {
+    h1 {
+        font-size: 30vw;
+
+    }
+
+    .container {
+        width: 80vw;
+    }
+
+
+}
